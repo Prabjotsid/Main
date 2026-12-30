@@ -1,6 +1,6 @@
 # Where things stand
 
-Last updated: 17 Nov 2026
+Last updated: 30 Dec 2026
 
 ## Done
 
@@ -69,6 +69,17 @@ PyTorch most likely; the error text was not captured). So on the Mac sound is
 missing, show the owner the pip error and decide together. Everything else
 in `learn-style` works without it. Not yet checked on the Mac: that the
 skills load and that `frames.py` / `transcribe.py` run.
+
+## Buzzfy (connected 30 Dec 2026)
+
+Connected as a claude.ai connector (`https://mcp.buzzfy.co/mcp`), checked
+working in a cloud session. The owner's Instagram is linked; plan is paid,
+"base" tier, billed weekly. Ready: post and account stats, reel checkup, best
+times, reading comments, publishing/scheduling, reel research, AI image/video
+(uses AI credits). Not available: DMs (permission not granted); replying to
+comments, automations and similar-reels search (need the MAX plan). Always
+get the owner's yes before posting, scheduling or spending credits. The
+separate `claude mcp add` route on the Mac is not confirmed as signed in.
 
 ## Next step
 
